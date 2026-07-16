@@ -1,0 +1,32 @@
+.app {
+  min-height: 100vh;
+  background-color: #f5f6fa;
+}
+
+.navbar-nav .nav-link {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.navbar-nav .nav-link.active {
+  color: #fff;
+}
+
+/* ทำให้รูปปกหนังสือมีขนาดเท่ากันทุกใบ */
+.book-cover {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+}
+
+.book-card {
+  transition: transform 0.15s ease-in-out;
+}
+
+.book-card:hover {
+  transform: translateY(-4px);
+}
+
+.clock-box,
+.counter-box {
+  background: #fff;
+}
